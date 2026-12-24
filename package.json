@@ -73,7 +73,7 @@
   },
   "overrides": {
     "glob": "^14.0.7",
-    "postcss-selector-parser": "^7.1.7"
+    "postcss-selector-parser": "^7.2.1"
   },
   "allowScripts": {
     "fsevents@2.3.3": true
